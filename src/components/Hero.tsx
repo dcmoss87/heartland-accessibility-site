@@ -46,7 +46,7 @@ export function Hero() {
               <span aria-hidden="true">95.9%</span>
             </span>
             <span className="block max-w-[28ch] text-sm leading-snug text-subtle">
-              of home pages across the web have detectable accessibility failures <a href="https://webaim.org/projects/million/" className="underline underline-offset-[3px]">WebAIM Million</a>, 2026)
+              of home pages across the web have detectable accessibility failures <a href="https://webaim.org/projects/million/" className="underline underline-offset-[3px]">(WebAIM Million</a>, 2026)
             </span>
           </div>
           <div

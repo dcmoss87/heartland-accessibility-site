@@ -14,7 +14,7 @@ const reasons = [
           rel="noopener noreferrer"
           className="underline"
         >
-          accessible.org
+        accessible.org
         </a>
         ). The rest require a human navigating with a screen reader, testing keyboard flows, and making judgment calls about real patient impact. Every audit includes manual keyboard and screen reader testing of your key pages.
       </>

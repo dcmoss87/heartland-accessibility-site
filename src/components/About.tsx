@@ -125,11 +125,10 @@ export function About() {
           </p>
           <p className="mb-4 max-w-[65ch] text-subtle">
             As a licensed Certified Occupational Therapy Assistant with 4+ years of
-            hands-on experience, I&apos;ve worked directly with stroke survivors,
-            patients with cognitive disabilities, and individuals learning to
-            navigate daily life with physical limitations. I understand exactly who
-            is blocked by an inaccessible healthcare website — because I&apos;ve
-            worked with them.
+            hands-on experience, I&apos;ve worked directly with individuals navigating
+            physical, visual, and cognitive limitations in their daily lives. I understand
+            exactly who is blocked by an inaccessible healthcare website — because
+            I&apos;ve worked with them.
           </p>
           <p className="mb-4 max-w-[65ch] text-subtle">
             As a frontend engineer with 4 years of professional experience and a BS

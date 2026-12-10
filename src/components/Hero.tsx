@@ -15,8 +15,7 @@ export function Hero() {
             Your patients deserve a website they can actually use.
           </h1>
           <p className="mb-8 max-w-[55ch] text-lg text-subtle">
-            I combine 5 years of clinical occupational therapy experience with 4
-            years of frontend engineering to identify accessibility barriers that
+            I combine experience in clinical occupational therapy and frontend engineering to identify accessibility barriers that
             automated tools miss — and explain them in language your team can act
             on.
           </p>

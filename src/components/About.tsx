@@ -82,7 +82,7 @@ const credentials = [
   {
     title: "Licensed COTA",
     description:
-      "5 years of clinical occupational therapy experience working directly with patients with disabilities",
+      "4+ years of clinical occupational therapy experience working directly with patients with disabilities",
     icon: IconActivity,
   },
   {
@@ -124,7 +124,7 @@ export function About() {
             technical or clinical. I bring both.
           </p>
           <p className="mb-4 max-w-[65ch] text-subtle">
-            As a licensed Certified Occupational Therapy Assistant with 5 years of
+            As a licensed Certified Occupational Therapy Assistant with 4+ years of
             hands-on experience, I&apos;ve worked directly with stroke survivors,
             patients with cognitive disabilities, and individuals learning to
             navigate daily life with physical limitations. I understand exactly who

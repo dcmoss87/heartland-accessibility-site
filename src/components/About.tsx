@@ -92,7 +92,7 @@ const credentials = [
     icon: IconCode,
   },
   {
-    title: "WCAG 2.1 AA",
+    title: "WCAG 2.2 AA",
     description:
       "All audits evaluated against the benchmark most commonly used in ADA web accessibility cases and settlements",
     icon: IconShield,

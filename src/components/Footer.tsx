@@ -39,7 +39,7 @@ export function Footer() {
         </nav>
         <p className="m-0 max-w-none text-xs text-white/70">
           &copy; {year} {BUSINESS_NAME}. This website is designed to
-          conform to WCAG 2.1 Level AA standards. Consulting services do not
+          conform to WCAG 2.2 Level AA standards. Consulting services do not
           constitute legal advice.
         </p>
       </div>

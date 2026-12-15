@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Accessibility Statement",
   description:
-    "Accessibility statement for Heartland Accessibility LLC — our commitment to WCAG 2.1 Level AA conformance.",
+    "Accessibility statement for Heartland Accessibility LLC — our commitment to WCAG 2.2 Level AA conformance.",
 };
 
 export default function AccessibilityStatementPage() {
@@ -41,7 +41,7 @@ export default function AccessibilityStatementPage() {
         </p>
         <p className="mb-4 max-w-[65ch] text-subtle">
           Heartland Accessibility LLC aims to conform to{" "}
-          <strong className="text-text">WCAG 2.1 Level AA</strong>. This website
+          <strong className="text-text">WCAG 2.2 Level AA</strong>. This website
           has been designed and built with that standard as the baseline.
         </p>
 

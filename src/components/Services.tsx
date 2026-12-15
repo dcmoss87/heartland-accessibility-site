@@ -76,7 +76,7 @@ export function Services() {
               Accessibility Audit
             </h3>
             <p className="m-0 text-subtle">
-              A thorough evaluation of your clinic website against WCAG 2.1 AA
+              A thorough evaluation of your clinic website against WCAG 2.2 AA
               standards using automated scanning, manual screen reader testing, and
               keyboard navigation testing.
             </p>
